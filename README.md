@@ -1,6 +1,6 @@
 # felipefaraone.com
 
-Personal portfolio site for Felipe Faraone — Senior Product Manager based in Sydney, Australia.
+Personal portfolio site for Felipe Faraone — Product Manager based in Sydney, Australia.
 
 ## What's here
 
